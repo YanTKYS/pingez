@@ -105,6 +105,7 @@ server01.example.local
 | 構成 | `PingEZ.ps1` 1ファイル（`#region` 単位で、入力取得・入力チェック / 各確認処理 / 保存処理 / GUI初期化 / エントリポイント に分かれる） |
 | 動作確認 | 手動確認。手順は [test_scenarios.md](test_scenarios.md)（正常系・異常系・再実行系・閉域端末での確認観点） |
 | 確認済み環境（過去の記録） | Windows 10 Pro / Enterprise、Windows 11 Pro / Enterprise、Windows PowerShell 5.1。本 README の整備時に再検証はしていません |
+| 変更履歴 | [docs/release-note.md](docs/release-note.md)（主要な変更を更新する運用） |
 | 設計上の位置づけ | 既製品との比較と今後の方針: [docs/comparison_with_existing_tools.md](docs/comparison_with_existing_tools.md) |
 | 保留中の検討 | 結果表示のタブ分割: [docs/design_tab_layout.md](docs/design_tab_layout.md) |
 | 維持する方針 | 確認専用であること（設定変更機能を追加しない）。詳細は `operation_handover.md` の「やってはいけないこと」 |
@@ -136,5 +137,6 @@ operation_handover.md   # 運用引継ぎ資料（利用場面・トラブルシ
 test_scenarios.md       # テストシナリオ
 docs/
   comparison_with_existing_tools.md  # 既製品との比較・今後の方針
+  release-note.md                    # 変更履歴（主要な変更のみ）
   design_tab_layout.md               # タブ構成変更の検討メモ（保留中）
 ```
